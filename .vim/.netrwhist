@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =2
+let g:netrw_dirhist_2='/Users/berdanka/Documents/Projects/todo_cli'
+let g:netrw_dirhist_1='/Users/berdanka/Documents/Projects'
+let g:netrw_dirhist_0='/Users/berdanka/Documents'
+let g:netrw_dirhist_9='/Users/berdanka'
+let g:netrw_dirhist_8='/Users/berdanka/Documents/Projects/todo_cli'
+let g:netrw_dirhist_7='/Users/berdanka/Documents/Projects'
+let g:netrw_dirhist_6='/Users/berdanka/Documents'
+let g:netrw_dirhist_5='/Users/berdanka'
+let g:netrw_dirhist_4='/Users/berdanka/.local'
+let g:netrw_dirhist_3='/Users/berdanka'
