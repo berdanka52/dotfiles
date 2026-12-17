@@ -24,7 +24,7 @@ ZSH_THEME="bira"
 # HYPHEN_INSENSITIVE="true"
 
 # Uncomment one of the following lines to change the auto-update behavior
-# zstyle ':omz:update' mode disabled  # disable automatic updates
+zstyle ':omz:update' mode disabled  # disable automatic updates
 # zstyle ':omz:update' mode auto      # update automatically without asking
 # zstyle ':omz:update' mode reminder  # just remind me to update when it's time
 
@@ -106,8 +106,15 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-export ZSH_COMPDUMP=$ZSH/cache/.zcompdump-$HOST
+# Start the display manager on login
+if [ -z "$DISPLAY" ] && [ "$XDG_VTNR" -eq 1 ]; then
 
-export LANG=en_US.UTF-8
-export LANGUAGE=en
+	# Also start the ssh-agent and add keys
+	eval "$(ssh-agent -s)"
+	ssh-add ~/.ssh/id_ed25519_Codeberg
+	
+	# Start the display manager
+	exec startx
+fi
+
 alias v="vim"
